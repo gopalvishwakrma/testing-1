@@ -1,0 +1,63 @@
+{
+  "title": "Pick a look for OwnersLane",
+  "question": "The redesign follows a city-survey sheet. Keep it, choose the alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "City Survey Sheet",
+      "lineage": "Indian municipal ward and land survey sheets",
+      "thesis": "A clear city plan helps people find the right property and understand every next step.",
+      "palette": ["#f4f1e8", "#173c40", "#167c7d", "#d1b875"],
+      "materials": ["survey-paper ground", "measured ink lines", "property photography"],
+      "viewport": "The opening pairs property search and app download as equal actions, then uses locality lines and a real app screen to orient visitors.",
+      "risk": "Map language can imply search features the site does not provide; locality graphics must stay illustrative and factual.",
+      "raised": [
+        {"from": "Pixel Arcade", "raise": "Use a strict modular grid so locality and property details scan quickly."},
+        {"from": "Oscilloscope", "raise": "Give fees and verification information clear, measured labels and values."},
+        {"from": "Sleeping City Fold", "raise": "Treat each locality as a distinct place with its real name, not as interchangeable content."},
+        {"from": "Sneaker Archive Wall", "raise": "Lead each property and pricing unit with a concise, recognizable label."},
+        {"from": "Character Reference Sheet", "raise": "Use color by meaning: verification and interactive state, never scattered decoration."}
+      ]
+    },
+    {
+      "id": "grounded-pick",
+      "kind": "pick",
+      "label": "Property Classifieds",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Local newspaper property classifieds",
+      "thesis": "A lively classified sheet makes homes and their terms easy to compare.",
+      "palette": ["#f6f2e8", "#222725", "#126e72", "#d8cdb5"],
+      "materials": ["newsprint", "ink rules", "photography"],
+      "viewport": "A structured property page puts the two primary actions up front, then moves through locality, trust, fees, and help as clearly headed columns.",
+      "risk": "The familiar newspaper form can feel conventional if it relies on tiny type or dense listings."
+    },
+    {
+      "id": "challenger-japanese-high-density-web",
+      "kind": "challenger",
+      "catalogId": "japanese-high-density-web",
+      "label": "Compact City Index",
+      "lineage": "Japanese high-density web interfaces",
+      "thesis": "A compact index keeps search, downloads, fees, trust, and help within one clear system.",
+      "palette": ["#ffffff", "#191e20", "#9b3931", "#e7e9e8"],
+      "materials": ["precise rules", "compact modules", "real property photography"],
+      "viewport": "A tightly ordered opening gives app installs and property discovery equal space, with each homepage function in a labeled module.",
+      "case": "Competitive: its information density supports the user's request to keep all homepage functions equally visible, while the city survey sheet identifies more directly with local property discovery.",
+      "risk": "Compact modules can become hard to read on phones if spacing and type are compressed.",
+      "verdict": "competitive"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code"},
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The usual",
+    "thesis": "A polished property marketplace with a familiar hero and feature sections.",
+    "palette": ["#ffffff", "#1d292b", "#08788a"],
+    "materials": ["clean grid", "product photography", "simple cards"],
+    "viewport": "The expected split hero leads into familiar rows for product benefits, pricing, trust, and FAQs.",
+    "risk": "This is familiar and easy to scan, but it may feel interchangeable with other property sites."
+  },
+  "steer": true
+}
